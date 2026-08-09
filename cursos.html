@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo de cursos online de RAM DEVs.">
+  <title>Cursos | RAM DEVs</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="bg-soft">
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand logo-ram" href="index.html"><strong>RAM</strong><small>&lt;dev&gt;</small></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav mx-auto gap-lg-3 py-3 py-lg-0">
+            <li class="nav-item"><a class="nav-link" data-nav href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav href="cursos.html">Cursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#como-funciona">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav href="comunidad.html">Comunidad</a></li>
+          </ul>
+          <div class="d-flex flex-column flex-lg-row gap-2">
+            <a class="btn btn-link text-dark fw-semibold" href="acceso.html">Iniciar sesión</a>
+            <a class="btn btn-ram px-3" href="cursos.html">Explorar cursos</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="encabezado-pagina">
+      <div class="container">
+        <p class="etiqueta-seccion">Catálogo RAM DEVs</p>
+        <h1>Encontrá el curso ideal para vos.</h1>
+        <p>Aprendé habilidades tecnológicas con contenidos claros, prácticos y disponibles las 24 horas.</p>
+      </div>
+    </section>
+
+    <section class="seccion-espaciada" aria-label="Catálogo de cursos">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <!-- FILTROS -->
+          <aside class="col-lg-3">
+            <div class="panel-filtros">
+              <h2 class="h5 fw-bold mb-4">Buscar y filtrar</h2>
+
+              <label class="form-label fw-semibold small" for="buscar-curso">Nombre del curso</label>
+              <input class="form-control mb-3" id="buscar-curso" type="search" placeholder="¿Qué querés aprender?">
+
+              <label class="form-label fw-semibold small" for="filtro-categoria">Categoría</label>
+              <select class="form-select" id="filtro-categoria">
+                <option value="todas">Todas las categorías</option>
+                <option value="programacion">Programación</option>
+                <option value="tecnologia">Tecnología</option>
+                <option value="diseno-web">Diseño web</option>
+                <option value="informatica">Informática</option>
+              </select>
+
+              <hr class="my-4">
+              <p class="small text-secondary mb-0">
+                Los filtros funcionan con JavaScript y sirven como primera práctica de interacción.
+              </p>
+            </div>
+          </aside>
+
+          <!-- RESULTADOS -->
+          <div class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <p class="mb-0" id="cantidad-resultados"><strong>6 cursos</strong> disponibles</p>
+              <span class="badge text-bg-primary-subtle text-primary px-3 py-2">Cursos online</span>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-12 col-md-6 col-xl-4" data-curso data-categoria="programacion">
+                <article class="tarjeta-curso">
+                  <div class="portada-curso portada-azul">&lt;/&gt;<span class="nivel-curso">Inicial</span></div>
+                  <div class="p-4"><p class="categoria-curso mb-2">Programación</p><h3>Fundamentos de programación</h3><p class="descripcion">Algoritmos, variables y decisiones para comenzar a programar.</p><div class="datos-curso"><span>▤ 12 lecciones</span><span>◷ 8 horas</span></div><a class="d-flex justify-content-between mt-3 fw-bold text-ram" href="acceso.html">Ver curso <span>→</span></a></div>
+                </article>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-4" data-curso data-categoria="tecnologia">
+                <article class="tarjeta-curso">
+                  <div class="portada-curso portada-violeta">01<span class="nivel-curso">Inicial</span></div>
+                  <div class="p-4"><p class="categoria-curso mb-2">Tecnología</p><h3>Proyectos tecnológicos desde cero</h3><p class="descripcion">Sensores, automatización y pensamiento computacional.</p><div class="datos-curso"><span>▤ 10 lecciones</span><span>◷ 6 horas</span></div><a class="d-flex justify-content-between mt-3 fw-bold text-ram" href="acceso.html">Ver curso <span>→</span></a></div>
+                </article>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-4" data-curso data-categoria="diseno-web">
+                <article class="tarjeta-curso">
+                  <div class="portada-curso portada-naranja">{ }<span class="nivel-curso">Intermedio</span></div>
+                  <div class="p-4"><p class="categoria-curso mb-2">Diseño web</p><h3>Sitios web con HTML y CSS</h3><p class="descripcion">Páginas modernas, accesibles y adaptables a cada pantalla.</p><div class="datos-curso"><span>▤ 16 lecciones</span><span>◷ 12 horas</span></div><a class="d-flex justify-content-between mt-3 fw-bold text-ram" href="acceso.html">Ver curso <span>→</span></a></div>
+                </article>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-4" data-curso data-categoria="programacion">
+                <article class="tarjeta-curso">
+                  <div class="portada-curso portada-verde">Jv<span class="nivel-curso">Intermedio</span></div>
+                  <div class="p-4"><p class="categoria-curso mb-2">Programación</p><h3>Java orientado a objetos</h3><p class="descripcion">Clases, objetos, herencia y proyectos aplicados.</p><div class="datos-curso"><span>▤ 18 lecciones</span><span>◷ 14 horas</span></div><a class="d-flex justify-content-between mt-3 fw-bold text-ram" href="acceso.html">Ver curso <span>→</span></a></div>
+                </article>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-4" data-curso data-categoria="informatica">
+                <article class="tarjeta-curso">
+                  <div class="portada-curso portada-azul-oscuro">PC<span class="nivel-curso">Inicial</span></div>
+                  <div class="p-4"><p class="categoria-curso mb-2">Informática</p><h3>Herramientas digitales</h3><p class="descripcion">Organización, comunicación y creación de contenidos digitales.</p><div class="datos-curso"><span>▤ 9 lecciones</span><span>◷ 5 horas</span></div><a class="d-flex justify-content-between mt-3 fw-bold text-ram" href="acceso.html">Ver curso <span>→</span></a></div>
+                </article>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-4" data-curso data-categoria="tecnologia">
+                <article class="tarjeta-curso">
+                  <div class="portada-curso portada-rosa">IA<span class="nivel-curso">Intermedio</span></div>
+                  <div class="p-4"><p class="categoria-curso mb-2">Tecnología</p><h3>Introducción a la inteligencia artificial</h3><p class="descripcion">Conceptos fundamentales, usos responsables y actividades prácticas.</p><div class="datos-curso"><span>▤ 14 lecciones</span><span>◷ 10 horas</span></div><a class="d-flex justify-content-between mt-3 fw-bold text-ram" href="acceso.html">Ver curso <span>→</span></a></div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 bg-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+      <a class="logo-ram" href="index.html"><strong>RAM</strong><small>&lt;dev&gt;</small></a>
+      <span>Educación tecnológica, accesible y práctica.</span>
+      <span>Proyecto académico · CeRP del Litoral · 2026</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

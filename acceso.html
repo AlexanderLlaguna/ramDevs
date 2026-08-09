@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acceso de estudiantes a RAM DEVs.">
+  <title>Acceso | RAM DEVs</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand logo-ram" href="index.html"><strong>RAM</strong><small>&lt;dev&gt;</small></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav mx-auto gap-lg-3 py-3 py-lg-0">
+            <li class="nav-item"><a class="nav-link" data-nav href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav href="cursos.html">Cursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#como-funciona">Cómo funciona</a></li>
+            <li class="nav-item"><a class="nav-link" data-nav href="comunidad.html">Comunidad</a></li>
+          </ul>
+          <a class="btn btn-ram px-3" href="cursos.html">Explorar cursos</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina-acceso">
+    <div class="container-fluid p-0">
+      <div class="row g-0 align-items-stretch">
+        <section class="col-lg-5 acceso-presentacion d-flex align-items-center" aria-labelledby="titulo-acceso">
+          <div>
+            <p class="etiqueta-seccion text-info">Tu espacio de aprendizaje</p>
+            <h1 id="titulo-acceso">Seguí construyendo tu futuro digital.</h1>
+            <p class="mt-4">Accedé a tus cursos, retomá tus lecciones y consultá tu progreso desde cualquier dispositivo.</p>
+            <div class="p-3 mt-4 rounded-3 border border-light border-opacity-25 bg-white bg-opacity-10">
+              <strong>“La tecnología se aprende creando, probando y compartiendo.”</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="col-lg-7 d-flex justify-content-center align-items-center p-3 p-md-5" aria-label="Formularios de acceso">
+          <div class="tarjeta-acceso">
+            <ul class="nav nav-pills nav-fill mb-4" id="pestanasAcceso" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="ingresar-tab" data-bs-toggle="pill" data-bs-target="#ingresar"
+                  type="button" role="tab" aria-controls="ingresar" aria-selected="true">Ingresar</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="registro-tab" data-bs-toggle="pill" data-bs-target="#registro"
+                  type="button" role="tab" aria-controls="registro" aria-selected="false">Registrarme</button>
+              </li>
+            </ul>
+
+            <div class="tab-content">
+              <div class="tab-pane fade show active" id="ingresar" role="tabpanel" aria-labelledby="ingresar-tab" tabindex="0">
+                <p class="etiqueta-seccion">Bienvenido nuevamente</p>
+                <h2>Iniciar sesión</h2>
+                <p class="text-secondary small mb-4">Ingresá tus datos para continuar aprendiendo.</p>
+
+                <form data-demo-form>
+                  <div class="mb-3">
+                    <label class="form-label fw-semibold" for="correo-ingreso">Correo electrónico</label>
+                    <input class="form-control form-control-lg" id="correo-ingreso" type="email"
+                      placeholder="nombre@ejemplo.com" required>
+                  </div>
+                  <div class="mb-3">
+                    <div class="d-flex justify-content-between">
+                      <label class="form-label fw-semibold" for="contrasena-ingreso">Contraseña</label>
+                      <a class="small text-ram fw-semibold" href="#">¿La olvidaste?</a>
+                    </div>
+                    <input class="form-control form-control-lg" id="contrasena-ingreso" type="password"
+                      placeholder="Ingresá tu contraseña" required>
+                  </div>
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" id="recordarme" type="checkbox">
+                    <label class="form-check-label small" for="recordarme">Recordarme en este dispositivo</label>
+                  </div>
+                  <button class="btn btn-ram btn-lg w-100" type="submit">Ingresar →</button>
+                  <div class="alert alert-info d-none mt-3 mb-0 small" data-form-message role="alert"></div>
+                </form>
+
+                <div class="text-center mt-4">
+                  <a class="small fw-bold text-ram" href="mis-cursos.html">Ver panel de estudiante de ejemplo</a>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="registro" role="tabpanel" aria-labelledby="registro-tab" tabindex="0">
+                <p class="etiqueta-seccion">Nueva cuenta</p>
+                <h2>Registrarme</h2>
+                <p class="text-secondary small mb-4">Creá tu cuenta para comenzar a explorar los cursos.</p>
+
+                <form data-demo-form>
+                  <div class="mb-3">
+                    <label class="form-label fw-semibold" for="nombre-registro">Nombre completo</label>
+                    <input class="form-control" id="nombre-registro" type="text" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label fw-semibold" for="correo-registro">Correo electrónico</label>
+                    <input class="form-control" id="correo-registro" type="email" required>
+                  </div>
+                  <div class="mb-4">
+                    <label class="form-label fw-semibold" for="contrasena-registro">Contraseña</label>
+                    <input class="form-control" id="contrasena-registro" type="password" minlength="6" required>
+                    <div class="form-text">Debe contener al menos 6 caracteres.</div>
+                  </div>
+                  <button class="btn btn-ram btn-lg w-100" type="submit">Crear cuenta →</button>
+                  <div class="alert alert-info d-none mt-3 mb-0 small" data-form-message role="alert"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+      <a class="logo-ram" href="index.html"><strong>RAM</strong><small>&lt;dev&gt;</small></a>
+      <span>Educación tecnológica, accesible y práctica.</span>
+      <span>Proyecto académico · CeRP del Litoral · 2026</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
