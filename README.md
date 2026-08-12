@@ -1,6 +1,6 @@
 # RAM DEVs - Base del sistema (Semanas 4 a 6)
 
-Proyecto académico de una plataforma educativa para cursos online de informática,
+Proyecto para plataforma educativa para cursos online,
 programación y tecnología.
 
 ## Abrir en Visual Studio Code
